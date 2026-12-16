@@ -1,0 +1,50 @@
+/* PhishNet AI · Dalia Alotibi */
+:root{--ink:#f7ecf9;--mute:#c9b5d3;--plum:#5b3270;--deep:#1e0f27;--deep2:#2e1739;--rose:#f3d0c1;--copper:#c98a74;--ok:#7fd8b0;--bad:#ff8a8a;--warn:#ffd27f;--card:rgba(255,255,255,.06);--line:rgba(243,208,193,.18);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:radial-gradient(1200px 600px at 85% -10%,#4a2560 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#3a1d48 0%,transparent 55%),var(--deep);line-height:1.6}
+a{color:var(--rose)}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+header.brand{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20;background:rgba(30,15,39,.72)}
+header.brand svg{width:42px;height:42px;flex:none}
+header.brand .who{line-height:1.2}
+header.brand .who b{display:block;font-size:15px}
+header.brand .who small{color:var(--copper);letter-spacing:1.5px;font-size:11px;font-weight:600}
+header.brand .sp{flex:1}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:13px;font-weight:600;transition:.2s}
+.pill:hover{border-color:var(--rose);background:rgba(243,208,193,.12)}
+.btn{border:0;border-radius:12px;padding:11px 18px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,138,116,.35)}
+.btn.ghost{background:transparent;color:var(--rose);border:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+h1.title{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:26px 0 6px;background:linear-gradient(90deg,var(--rose),#fff,var(--copper));-webkit-background-clip:text;background-clip:text;color:transparent}
+p.lead{color:var(--mute);margin-bottom:22px;max-width:680px}
+input,select,textarea{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--copper);outline-offset:1px}
+label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+.grid{display:grid;gap:14px}
+footer.brand{text-align:center;color:var(--mute);font-size:12px;padding:30px 0 40px}
+footer.brand a{text-decoration:none}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+[hidden]{display:none!important}
+.lay{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;align-items:start}
+@media(max-width:880px){.lay{grid-template-columns:1fr}}
+textarea#msg{min-height:130px}
+.res{margin-top:14px;padding:16px;border-radius:14px;background:rgba(0,0,0,.25)}
+.gauge{height:14px;border-radius:9px;background:linear-gradient(90deg,#7fd8b0,#ffd27f,#ff8a8a);position:relative;margin:10px 0 4px}
+.gauge i{position:absolute;top:-5px;width:4px;height:24px;border-radius:3px;background:#fff;box-shadow:0 0 8px #fff;transition:left .4s}
+.verdict{font-size:22px;font-weight:700}
+.tok{display:inline-block;margin:3px;padding:2px 8px;border-radius:8px;font-size:13px}
+.cm{display:grid;grid-template-columns:auto 1fr 1fr;gap:4px;font-size:13px;text-align:center;margin-top:8px}
+.cm div{padding:10px;border-radius:8px;background:rgba(255,255,255,.04)}
+.cm .h{background:none;color:var(--mute)}
+.cm .g{background:rgba(127,216,176,.2)}.cm .b{background:rgba(255,138,138,.16)}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.metrics div{background:rgba(255,255,255,.04);border-radius:10px;padding:10px;text-align:center}
+.metrics b{display:block;font-size:22px;color:var(--rose)}.metrics small{color:var(--mute);font-size:12px}
+.ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ex button{font-size:12px}
+h3{font-size:15px;margin:12px 0 6px;color:var(--mute)}
+.steps{font-size:13px;color:var(--mute)}.steps li{margin:4px 18px}
